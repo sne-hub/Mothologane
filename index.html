@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#3b251b">
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="Boitumelo and Unathi’s traditional wedding guest hub. Find your table, view the programme and enjoy the photographs.">
+<title>#Motsholochella — Boitumelo &amp; Unathi</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main id="home" class="view home" aria-labelledby="wedding-title">
+ <header class="heading">
+  <h1 id="wedding-title" class="hashtag">#Motsholochella</h1>
+  <p class="couple">Boitumelo &amp; Unathi</p>
+  <div class="heartline" aria-hidden="true"><span>♡</span></div>
+  <p class="date">18 December 2026</p>
+ </header>
+ <nav class="actions" aria-label="Wedding information">
+  <a class="action primary" href="#seat">Find your seat</a>
+  <a class="action" href="#programme">View programme</a>
+  <a class="action" href="https://qr.fm/UN5bO3" target="_blank" rel="noopener noreferrer">View photos</a>
+ </nav>
+</main>
+<section id="seat" class="view subpage" aria-labelledby="seat-title" hidden>
+ <div class="subhero">
+  <a class="back" href="#home">Back to home</a>
+  <p class="brand">#Motsholochella</p>
+  <h2 id="seat-title" tabindex="-1">Find your seat</h2>
+  <p>Type your first name or surname to find your table.</p>
+ </div>
+ <div class="subcontent">
+  <form role="search" id="search-form" autocomplete="off">
+   <label for="guest-search">Guest name</label>
+   <div class="search-wrap">
+    <svg width="21" height="21" viewBox="0 0 24 24" fill="none" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5" stroke="currentColor" stroke-width="1.8"/><path d="m16 16 4.4 4.4" stroke="currentColor" stroke-width="1.8" stroke-linecap="round"/></svg>
+    <input id="guest-search" type="search" placeholder="Enter your name" aria-describedby="search-status">
+    <button type="button" id="clear-search" class="clear" hidden>Clear</button>
+   </div>
+  </form>
+  <p class="search-status" id="search-status" aria-live="polite">Enter at least two letters to search.</p>
+  <div id="selected-guest" class="seat-result" hidden aria-live="polite"></div>
+  <ul id="results" class="results" aria-label="Matching guests"></ul>
+  <div class="seating-help">
+   <p><strong>Chonco family:</strong> reserved seating at Tables 01–04. An usher can help you find your table.</p>
+   <a href="assets/seating-chart.pdf" target="_blank" rel="noopener noreferrer">View full seating chart (PDF)</a>
+  </div>
+ </div>
+ <footer class="footer">Boitumelo &amp; Unathi · 18 December 2026</footer>
+</section>
+<section id="programme" class="view subpage" aria-labelledby="programme-title" hidden>
+ <div class="subhero">
+  <a class="back" href="#home">Back to home</a>
+  <p class="brand">#Motsholochella</p>
+  <h2 id="programme-title" tabindex="-1">Wedding programme</h2>
+  <p>18 December 2026</p>
+ </div>
+ <div class="subcontent">
+  <ol class="programme-list" aria-label="Order of proceedings">
+   <li>Opening prayer</li>
+   <li>Welcome</li>
+   <li>Parents</li>
+   <li>Maternal aunt</li>
+   <li>Paternal aunt</li>
+   <li>Siblings &amp; cousin</li>
+   <li>Friend</li>
+   <li>Chonco family representative</li>
+   <li>Words of appreciation <span>From the couple</span></li>
+   <li>Vote of thanks</li>
+  </ol>
+  <div class="lunch-note"><p>Lunch will be served.</p></div>
+ </div>
+ <footer class="footer">Boitumelo &amp; Unathi · 18 December 2026</footer>
+</section>
+<section id="photos" class="view subpage" aria-labelledby="photos-title" hidden>
+ <div class="subhero">
+  <a class="back" href="#home">Back to home</a>
+  <p class="brand">#Motsholochella</p>
+  <h2 id="photos-title" tabindex="-1">Wedding photos</h2>
+  <p>Our forever begins.</p>
+ </div>
+ <div class="subcontent">
+  <section class="placeholder">
+   <div class="line-icon" aria-hidden="true"><svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round"><path d="M4 7h4l2-3h4l2 3h4a1.5 1.5 0 0 1 1.5 1.5v10A1.5 1.5 0 0 1 20 20H4a1.5 1.5 0 0 1-1.5-1.5v-10A1.5 1.5 0 0 1 4 7Z"/><circle cx="12" cy="13" r="4"/></svg></div>
+   <h3>Wedding photo gallery</h3>
+   <p>Enjoy photographs and memories from the celebration.</p>
+   <a class="gallery-link" href="https://qr.fm/UN5bO3" target="_blank" rel="noopener noreferrer">Open photo gallery</a>
+  </section>
+ </div>
+ <footer class="footer">Boitumelo &amp; Unathi · 18 December 2026</footer>
+</section>
+<script src="guest-data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
